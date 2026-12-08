@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you reference or adapt UtoysTvmagz.io in your project or media showcase, please cite it as below."
+title: "UtoysTvmagz.io — Media, Reviews, Custom Builds & Studio Gear Showcase"
+version: 1.0.0
+date-released: 2026-12-07
+authors:
+  - family-names: "Coronado"
+    given-names: "Reginald G."
+url: "https://utoystvmagz.github.io/"
+repository-code: "https://github.com/reginaldcoronado/Utoystvmagz.io"
+license: MIT
+keywords:
+  - utoystvmagz
+  - github-pages
+  - cloudflare-pages
+  - tech-reviews
+  - custom-pc-builds
+  - studio-gear
+  - zero-dependency
+  - static-site

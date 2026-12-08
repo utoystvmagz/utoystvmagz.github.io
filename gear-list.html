@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Complete searchable camera, audio, editing workstation, and IT lab gear list for @UtoysTvmagz." />
+  <title>Gear List | UtoysTvmagz.io</title>
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-container" aria-label="Primary Navigation">
+      <a href="./index.html" class="brand">UTOYS<span>TVMAGZ</span>.IO</a>
+      <div class="nav-links">
+        <a href="./index.html">Home</a>
+        <a href="./reviews.html">Reviews</a>
+        <a href="./builds.html">Builds</a>
+        <a href="./videos.html">Videos</a>
+        <a href="./gear-list.html">Gear List</a>
+        <a href="./about.html">About</a>
+      </div>
+      <div class="nav-actions">
+        <span class="env-pill">Cloudflare + GH Pages</span>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle color theme">Light Mode</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    
+    <div class="section-header">
+      <h2>Studio, Camera, Audio &amp; IT Lab Gear List</h2>
+    </div>
+
+    <div class="controls-bar">
+      <div class="filter-pills" role="group" aria-label="Gear Categories">
+        <button type="button" class="pill active" data-filter="all">All Gear</button>
+        <button type="button" class="pill" data-filter="camera">Camera &amp; Lighting</button>
+        <button type="button" class="pill" data-filter="audio">Audio</button>
+        <button type="button" class="pill" data-filter="editing">Editing &amp; Compute</button>
+        <button type="button" class="pill" data-filter="network">IT &amp; Network</button>
+      </div>
+      <input type="search" id="filter-search" class="search-input" placeholder="Search gear..." aria-label="Search gear" />
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Equipment / Tool</th>
+            <th>Category</th>
+            <th>Primary Studio Use</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr data-category="camera">
+            <td><strong>4K Tabletop &amp; B-Roll Camera Rig</strong></td>
+            <td>Camera &amp; Lighting</td>
+            <td>Overhead toy unboxings, macro product shots &amp; A-roll</td>
+            <td><span class="rating-pill">In Use</span></td>
+          </tr>
+          <tr data-category="audio">
+            <td><strong>Studio Cardioid Microphone + Boom Arm</strong></td>
+            <td>Audio</td>
+            <td>Voiceovers, tutorials &amp; commentary recording</td>
+            <td><span class="rating-pill">In Use</span></td>
+          </tr>
+          <tr data-category="editing">
+            <td><strong>Ryzen 5 Workstation + Corona Cut Studio Suite</strong></td>
+            <td>Editing &amp; Compute</td>
+            <td>Video assembly, LUT color passes &amp; static web builds</td>
+            <td><span class="rating-pill">Primary</span></td>
+          </tr>
+          <tr data-category="editing">
+            <td><strong>Asus X555LAB Portable Workstation</strong></td>
+            <td>Editing &amp; Compute</td>
+            <td>Mobile scripting, Git pushes &amp; field diagnostics</td>
+            <td><span class="rating-pill">Active</span></td>
+          </tr>
+          <tr data-category="network">
+            <td><strong>Gigabit LAN Switch &amp; Mapped SMB Storage</strong></td>
+            <td>IT &amp; Network</td>
+            <td>Cross-PC media transfer &amp; automated folder backups</td>
+            <td><span class="rating-pill">Online</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div id="empty-state" class="empty-state">No gear matches your current filter or search query.</div>
+    </div>
+    
+
+    <section class="ecosystem-bar" aria-label="Connected Studio Ecosystem">
+      <h3>Connected Reginald G. Coronado Ecosystem</h3>
+      <div class="eco-links">
+        <a class="eco-chip" href="https://utoystvmagz.github.io" target="_blank" rel="noopener noreferrer">UtoysTvmagz Media &amp; Gear Hub</a>
+        <a class="eco-chip" href="https://reginaldcoronado.github.io" target="_blank" rel="noopener noreferrer">Corona Cut Studio &amp; Post-Production</a>
+        <a class="eco-chip" href="https://reginaldcoronado-it.github.io" target="_blank" rel="noopener noreferrer">Enterprise IT Support &amp; CV</a>
+        <a class="eco-chip" href="https://www.youtube.com/@UtoysTvmagz" target="_blank" rel="noopener noreferrer">YouTube @UtoysTvmagz</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>&copy; 2026 Reginald G. Coronado &bull; Hosted on <strong>utoystvmagz.github.io</strong> &amp; Cloudflare Pages (MIT License)</div>
+      <div>
+        <a href="mailto:reginaldcoronado@gmail.com">reginaldcoronado@gmail.com</a> &bull;
+        <a href="https://www.linkedin.com/in/regcor2726" target="_blank" rel="noopener noreferrer">LinkedIn in/regcor2726</a> &bull;
+        <a href="https://www.youtube.com/@UtoysTvmagz" target="_blank" rel="noopener noreferrer">@UtoysTvmagz</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./assets/js/main.js"></script>
+</body>
+</html>

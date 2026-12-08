@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Custom PC, editing workstation, and IT lab builds by Reginald G. Coronado." />
+  <title>Custom Builds | UtoysTvmagz.io</title>
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-container" aria-label="Primary Navigation">
+      <a href="./index.html" class="brand">UTOYS<span>TVMAGZ</span>.IO</a>
+      <div class="nav-links">
+        <a href="./index.html">Home</a>
+        <a href="./reviews.html">Reviews</a>
+        <a href="./builds.html">Builds</a>
+        <a href="./videos.html">Videos</a>
+        <a href="./gear-list.html">Gear List</a>
+        <a href="./about.html">About</a>
+      </div>
+      <div class="nav-actions">
+        <span class="env-pill">Cloudflare + GH Pages</span>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle color theme">Light Mode</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    
+    <div class="section-header">
+      <h2>Custom PC, Studio &amp; Lab Builds</h2>
+    </div>
+
+    <div class="controls-bar">
+      <div class="filter-pills" role="group" aria-label="Build Categories">
+        <button type="button" class="pill active" data-filter="all">All Builds</button>
+        <button type="button" class="pill" data-filter="workstation">Editing Workstations</button>
+        <button type="button" class="pill" data-filter="homelab">IT &amp; Network Lab</button>
+        <button type="button" class="pill" data-filter="mobile">Mobile Field Rig</button>
+      </div>
+      <input type="search" id="filter-search" class="search-input" placeholder="Search builds &amp; specs..." aria-label="Search builds" />
+    </div>
+
+    <section class="grid">
+      <article class="card" data-category="workstation">
+        <div>
+          <div class="card-meta"><span>Workstation</span><span class="status-badge">Active Production</span></div>
+          <h3>Ryzen 5 NLE &amp; Render Rig</h3>
+          <p>Primary post-production desktop paired with Corona Cut Studio workflows, NVMe scratch storage, and dual-display color monitoring.</p>
+        </div>
+        <div class="telemetry-row"><span>Role</span><span class="telemetry-val">4K/1080p Edit &amp; Render</span></div>
+      </article>
+
+      <article class="card" data-category="mobile">
+        <div>
+          <div class="card-meta"><span>Mobile Field Rig</span><span class="status-badge">Active</span></div>
+          <h3>Asus X555LAB Portable Dev &amp; Capture Station</h3>
+          <p>Tuned Windows 10 field laptop for on-location scripting, GitHub Desktop deployments, and portable audio capture.</p>
+        </div>
+        <div class="telemetry-row"><span>Role</span><span class="telemetry-val">Field Git &amp; Scripting</span></div>
+      </article>
+
+      <article class="card" data-category="homelab">
+        <div>
+          <div class="card-meta"><span>IT &amp; Network Lab</span><span class="status-badge">Online</span></div>
+          <h3>Cross-Machine LAN &amp; Mapped Drive Storage</h3>
+          <p>High-speed local SMB file sharing and automated scheduled backups bridging desktop render nodes and laptop workstations.</p>
+        </div>
+        <div class="telemetry-row"><span>Role</span><span class="telemetry-val">Shared Asset Vault</span></div>
+      </article>
+    </section>
+    <div id="empty-state" class="empty-state">No builds match your current filter or search query.</div>
+    
+
+    <section class="ecosystem-bar" aria-label="Connected Studio Ecosystem">
+      <h3>Connected Reginald G. Coronado Ecosystem</h3>
+      <div class="eco-links">
+        <a class="eco-chip" href="https://utoystvmagz.github.io" target="_blank" rel="noopener noreferrer">UtoysTvmagz Media &amp; Gear Hub</a>
+        <a class="eco-chip" href="https://reginaldcoronado.github.io" target="_blank" rel="noopener noreferrer">Corona Cut Studio &amp; Post-Production</a>
+        <a class="eco-chip" href="https://reginaldcoronado-it.github.io" target="_blank" rel="noopener noreferrer">Enterprise IT Support &amp; CV</a>
+        <a class="eco-chip" href="https://www.youtube.com/@UtoysTvmagz" target="_blank" rel="noopener noreferrer">YouTube @UtoysTvmagz</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>&copy; 2026 Reginald G. Coronado &bull; Hosted on <strong>utoystvmagz.github.io</strong> &amp; Cloudflare Pages (MIT License)</div>
+      <div>
+        <a href="mailto:reginaldcoronado@gmail.com">reginaldcoronado@gmail.com</a> &bull;
+        <a href="https://www.linkedin.com/in/regcor2726" target="_blank" rel="noopener noreferrer">LinkedIn in/regcor2726</a> &bull;
+        <a href="https://www.youtube.com/@UtoysTvmagz" target="_blank" rel="noopener noreferrer">@UtoysTvmagz</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./assets/js/main.js"></script>
+</body>
+</html>
