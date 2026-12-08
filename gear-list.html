@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Complete searchable camera, audio, editing workstation, and IT lab gear list for @UtoysTvmagz." />
+  <meta name="description" content="Complete studio hardware, AMD Ryzen 5 3400G, Asus X555LAB, DJI Mavic Mini SE, POCO X3 NFC, lighting, and motorcycle gear list for @UtoysTvmagz." />
   <title>Gear List | UtoysTvmagz.io</title>
   <link rel="stylesheet" href="./assets/css/style.css" />
 </head>
@@ -27,68 +27,122 @@
   </header>
 
   <main class="container">
-    
     <div class="section-header">
-      <h2>Studio, Camera, Audio &amp; IT Lab Gear List</h2>
+      <h2>Studio Workstation, Drone, Mobile &amp; Moto Gear List</h2>
+      <a href="./videos.html" class="btn btn-secondary">Watch Gear in Action</a>
     </div>
 
     <div class="controls-bar">
       <div class="filter-pills" role="group" aria-label="Gear Categories">
-        <button type="button" class="pill active" data-filter="all">All Gear</button>
-        <button type="button" class="pill" data-filter="camera">Camera &amp; Lighting</button>
-        <button type="button" class="pill" data-filter="audio">Audio</button>
-        <button type="button" class="pill" data-filter="editing">Editing &amp; Compute</button>
-        <button type="button" class="pill" data-filter="network">IT &amp; Network</button>
+        <button type="button" class="pill active" data-filter="all">All Gear (12)</button>
+        <button type="button" class="pill" data-filter="compute">PC &amp; Laptops</button>
+        <button type="button" class="pill" data-filter="camera-drone">Drones &amp; Mobile</button>
+        <button type="button" class="pill" data-filter="studio-desk">Studio &amp; Lighting</button>
+        <button type="button" class="pill" data-filter="moto-field">Moto &amp; Field</button>
       </div>
-      <input type="search" id="filter-search" class="search-input" placeholder="Search gear..." aria-label="Search gear" />
+      <input type="search" id="filter-search" class="search-input" placeholder="Search gear (e.g., Ryzen 5 3400G, Asus X555LAB, Mavic Mini SE, POCO X3)..." aria-label="Search gear" />
     </div>
 
     <div class="table-wrap">
       <table>
         <thead>
           <tr>
-            <th>Equipment / Tool</th>
+            <th>Gear / Hardware</th>
             <th>Category</th>
-            <th>Primary Studio Use</th>
+            <th>Key Specs &amp; Studio Role</th>
             <th>Status</th>
+            <th>Episode / Link</th>
           </tr>
         </thead>
         <tbody>
-          <tr data-category="camera">
-            <td><strong>4K Tabletop &amp; B-Roll Camera Rig</strong></td>
-            <td>Camera &amp; Lighting</td>
-            <td>Overhead toy unboxings, macro product shots &amp; A-roll</td>
-            <td><span class="rating-pill">In Use</span></td>
+          <tr data-category="compute">
+            <td><strong>AMD Ryzen 5 3400G Custom Desktop</strong></td>
+            <td>PC &amp; Laptops</td>
+            <td>Quad-core Zen+ APU with Radeon Vega 11 graphics; primary workdesk for video editing, web engineering, and Cloudflare deployments.</td>
+            <td><span class="status-badge">Primary Workdesk</span></td>
+            <td><a href="https://www.youtube.com/watch?v=3c1P3oN9gIc" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Build Video</a></td>
           </tr>
-          <tr data-category="audio">
-            <td><strong>Studio Cardioid Microphone + Boom Arm</strong></td>
-            <td>Audio</td>
-            <td>Voiceovers, tutorials &amp; commentary recording</td>
-            <td><span class="rating-pill">In Use</span></td>
+          <tr data-category="compute">
+            <td><strong>Asus X555LAB Laptop</strong></td>
+            <td>PC &amp; Laptops</td>
+            <td>Windows 10 mobile backup workstation synced via GitHub Desktop for remote IT work, field scripts, and travel editing.</td>
+            <td><span class="status-badge">Mobile Backup</span></td>
+            <td><a href="./builds.html" class="btn btn-secondary">Build Card</a></td>
           </tr>
-          <tr data-category="editing">
-            <td><strong>Ryzen 5 Workstation + Corona Cut Studio Suite</strong></td>
-            <td>Editing &amp; Compute</td>
-            <td>Video assembly, LUT color passes &amp; static web builds</td>
-            <td><span class="rating-pill">Primary</span></td>
+          <tr data-category="camera-drone">
+            <td><strong>DJI Mavic Mini SE</strong></td>
+            <td>Drones &amp; Mobile</td>
+            <td>249g 3-axis motorized gimbal aerial camera used for 4K/2.7K scenic drone footage across Laguna and the Ilocos Region.</td>
+            <td><span class="status-badge">Active Aerial</span></td>
+            <td><a href="https://www.youtube.com/watch?v=XnLE8Cr7DoY" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Review Video</a></td>
           </tr>
-          <tr data-category="editing">
-            <td><strong>Asus X555LAB Portable Workstation</strong></td>
-            <td>Editing &amp; Compute</td>
-            <td>Mobile scripting, Git pushes &amp; field diagnostics</td>
-            <td><span class="rating-pill">Active</span></td>
+          <tr data-category="camera-drone">
+            <td><strong>POCO X3 NFC (6GB / 128GB)</strong></td>
+            <td>Drones &amp; Mobile</td>
+            <td>Snapdragon 732G, 120Hz DotDisplay, 64MP Sony IMX682 quad camera; primary mobile B-roll camera, Shorts rig, and FPV controller screen.</td>
+            <td><span class="status-badge">Active Mobile</span></td>
+            <td><a href="https://www.youtube.com/watch?v=7gJ-xP6vXIs" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Review Video</a></td>
           </tr>
-          <tr data-category="network">
-            <td><strong>Gigabit LAN Switch &amp; Mapped SMB Storage</strong></td>
-            <td>IT &amp; Network</td>
-            <td>Cross-PC media transfer &amp; automated folder backups</td>
-            <td><span class="rating-pill">Online</span></td>
+          <tr data-category="camera-drone">
+            <td><strong>LF606 Mini Folding 4K WiFi Drone</strong></td>
+            <td>Drones &amp; Mobile</td>
+            <td>Compact foldable beginner trainer drone for indoor flight testing and line-of-sight practice.</td>
+            <td><span class="status-badge">Trainer Unit</span></td>
+            <td><a href="https://www.youtube.com/watch?v=l8exsEufFrs" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Review Video</a></td>
+          </tr>
+          <tr data-category="studio-desk">
+            <td><strong>Complete Ring Light Studio Kit</strong></td>
+            <td>Studio &amp; Lighting</td>
+            <td>Bi-color LED ring light with adjustable tripod mount for key lighting tabletop unboxings and product reviews.</td>
+            <td><span class="status-badge">Active Lighting</span></td>
+            <td><a href="https://www.youtube.com/watch?v=ydV9BTERZGM" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Setup Video</a></td>
+          </tr>
+          <tr data-category="studio-desk">
+            <td><strong>DIY Home Office Desk &amp; Monitor Riser</strong></td>
+            <td>Studio &amp; Lighting</td>
+            <td>Reinforced workdesk surface with multi-compartment desktop organizer and elevated display stand.</td>
+            <td><span class="status-badge">Active Desk</span></td>
+            <td><a href="https://www.youtube.com/watch?v=7m4cTzmGMDQ" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Desk Build</a></td>
+          </tr>
+          <tr data-category="studio-desk">
+            <td><strong>Ergonomic Mesh &amp; Executive Gaming Chairs</strong></td>
+            <td>Studio &amp; Lighting</td>
+            <td>Dual studio seating setup supporting long NLE editing timelines and remote IT troubleshooting sessions.</td>
+            <td><span class="status-badge">Active Seating</span></td>
+            <td><a href="https://www.youtube.com/watch?v=56WTGTWDyy0" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Chair Review</a></td>
+          </tr>
+          <tr data-category="compute">
+            <td><strong>Cross-Machine Gigabit LAN &amp; SMB Vault</strong></td>
+            <td>PC &amp; Laptops</td>
+            <td>Local wired network share and scheduled backup bridge linking the Ryzen 5 desktop and Asus X555LAB laptop.</td>
+            <td><span class="status-badge">Online</span></td>
+            <td><a href="./builds.html" class="btn btn-secondary">Lab Specs</a></td>
+          </tr>
+          <tr data-category="studio-desk">
+            <td><strong>4-Shelf Heavy-Duty Metal Storage Rack</strong></td>
+            <td>Studio &amp; Lighting</td>
+            <td>Modular steel rack storing camera bags, drone batteries, test hardware, and motorcycle maintenance tools.</td>
+            <td><span class="status-badge">Active Storage</span></td>
+            <td><a href="https://www.youtube.com/watch?v=vvB_hA688U4" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Assembly Guide</a></td>
+          </tr>
+          <tr data-category="moto-field">
+            <td><strong>Kawasaki Fury 125 (Custom Rear Disc &amp; Hydraulic Switch)</strong></td>
+            <td>Moto &amp; Field</td>
+            <td>Upgraded with rear hydraulic disc brake conversion, banjo hydraulic brake switch, and rebuilt swing arm bushings for touring &amp; motocamping.</td>
+            <td><span class="status-badge">Touring Ready</span></td>
+            <td><a href="https://www.youtube.com/watch?v=J-MkrAULZm8" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Long-Term Review</a></td>
+          </tr>
+          <tr data-category="moto-field">
+            <td><strong>SYM 125 Scooter (Tuned Valve &amp; Carburetor)</strong></td>
+            <td>Moto &amp; Field</td>
+            <td>Precision-adjusted valve clearance and cleaned carburetor setup for reliable city errands and utility rides.</td>
+            <td><span class="status-badge">Field Ready</span></td>
+            <td><a href="https://www.youtube.com/watch?v=oST6optPplo" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Tune-Up Guide</a></td>
           </tr>
         </tbody>
       </table>
-      <div id="empty-state" class="empty-state">No gear matches your current filter or search query.</div>
+      <div id="empty-state" class="empty-state">No gear items match your current filter or search query.</div>
     </div>
-    
 
     <section class="ecosystem-bar" aria-label="Connected Studio Ecosystem">
       <h3>Connected Reginald G. Coronado Ecosystem</h3>
