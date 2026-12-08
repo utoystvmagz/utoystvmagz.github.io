@@ -1,9 +1,4 @@
-/reviews       /reviews.html       200
-/builds        /builds.html        200
-/videos        /videos.html        200
-/gear-list     /gear-list.html     200
-/gear          /gear-list.html     301
-/about         /about.html         200
+/gear          /gear-list                          301
 /go/yt         https://www.youtube.com/@UtoysTvmagz   302
 /go/studio     https://reginaldcoronado.github.io     302
 /go/it         https://reginaldcoronado-it.github.io  302
